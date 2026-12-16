@@ -16,7 +16,7 @@
 - **What Tech *Cannot* Do (Hard Limits):**
   - Nobody can build a new precursor gate from scratch (yet).
   - Ships cannot jump *without* a live gate (or a stolen/experimental precursor override key).
-  - Real-time FTL comms across systems do not exist—information travels at the speed of ships.
+  - Real-time FTL comms across systems do not exist—civilian and corporate information travels at the speed of ships (only direct precursor-network override pulses from a Master Relay core like Helios-Zero can propagate simultaneously across linked gates).
 
 ## 4. Key Locations & Timeline
 - **Silt-9 Relay:** Starting jump hub where Dex picks up the sealed "urgent medical supplies" manifest.
