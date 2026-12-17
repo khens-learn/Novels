@@ -9,7 +9,7 @@
 ## Act Structure Overview
 - **Act I (Chapters 1–5) — *The Uninvited Guest*:** Picking up immediately after Book 6's final beat, *The Margin of Error* flips back to **The Concordance Ring** with **Archivist-Fragment Nine**'s decrypted **466 Hz** trace. **Custodian-Archivist Seven** identifies the signal as **The Cantor**—a 4,000-year-old calibration and sector-pruning engine beyond **Gate Sigma-Three**—and authorizes an emergency Scout & Envoy addendum putting **Dr. Linnea Sato** and **Nine** aboard. Racing outbound on **5 spare vacuum tubes** after a warning from **Tesk**, the crew discovers harmonic-purist zealot **Cantor-Acolyte Zevra of the Seventh Chime** (***The Perfect Fifth***) already prying **Gate Sigma-Three** open with a **466 Hz** carrier, forcing Sunny to thread the blinding white-gold chute into **The White Drift**.
 - **Act II (Chapters 6–10) — *The White Drift*:** Emerging into **The White Drift**'s blinding white-dwarf crystal belts around the 90-kilometer **Octave Forge**, the crew finds a hidden, uncorrupted enclave of **The Chorale** inside **The Crystal Refuge** and learns **The Dampening** was acoustic camouflage hiding the network from **The Cantor**'s purge. After an ambush by ***The Perfect Fifth*** costs **2 more spare tubes**, Zevra reaches the Forge's outer **Calibration Spire** first and triggers **Full Sector Purge**—knocking *The Margin of Error* into crystal debris, cracking Nine down to **0.01% power**, and starting a **2-hour-15-minute** **466 Hz** purge clock aimed straight back at humanity's 17 gates.
-- **Act III (Chapters 11–15) — *The Four-Octave Chord*:** Realizing their messy analog vacuum tubes survived the **466 Hz** shockwave where solid-state ships would fry, Dex and Vicky rally the **Chorale enclave** as living **466 Hz** resonators and charge **The Octave Forge** wing-to-wing. Burning Bram's final **2 spare tubes** (**0 spares** left), they outlast Zevra—whose overloaded solid-state array fries ***The Perfect Fifth***—and lock onto the vibrating intake plinth to broadcast the **Four-Octave Concordance Chord** (**116.5 Hz + 233 Hz + 349.5 Hz + 466 Hz**). **The Cantor** shifts to sapphire **Passive Archive Mode**, Zevra joins Thorne and Vane in **Booth Six**, and Seven's first decrypted **Cantor Archive** star-map reveals a living **Zero-Drift** **233 Hz** distress call beyond the farthest rim.
+- **Act III (Chapters 11–15) — *The Calibration Chamber*:** Letting the emotional weight of their journey land, Dex and Vicky rally the **Chorale enclave** to screen their approach while Bram rigs the **24-tube + Vellani capacitor** bus as a hardened analog witness-relay (burning his final **2 spare tubes**, leaving **0 spares**). Inside **The Octave Forge**'s cathedral-like white-glass **Calibration Chamber**, Dex, Vicky, Sato, and Nine confront Zevra in a **Live Diagnostic Audit** before **The Cantor**—exposing Zevra's forced purge as falsified tampering and proving the network is alive. **The Cantor** shifts to sapphire **Passive Archive Mode** and revokes the Choir's purge authority; shaken, **Zevra** cuts clamps and **escapes** back through **Gate Sigma-Three**. Returning to **The Concordance Ring**, Dex and Vicky face **The Choir of the First Note**'s formal **Charter Challenge** (**Provisional Audit Review** over humanity's 17 gates) just as Seven's first decrypted **Cantor Archive** star-map reveals a living **Zero-Drift** **233 Hz** distress call beyond the farthest rim.
 
 ---
 
@@ -71,7 +71,7 @@
 ### Chapter 8 — *The Choir's Bargain*
 - **Setting:** **The Crystal Refuge** & surrounding crystal dust-belt.
 - **Beats:**
-  - Linking into the nursery-node, **Nine** translates the enclave's memory: **The Cantor** cannot tell silent ruins apart from living worlds—it wipes uncalibrated **233 Hz** drift unless answered with a living **Four-Octave Concordance Chord** (**116.5 Hz + 233 Hz + 349.5 Hz + 466 Hz**).
+  - Linking into the nursery-node, **Nine** translates the enclave's memory: **The Cantor** runs a literal **Diagnostic Audit** inside its **Calibration Chamber** and can be halted by proving the network is inhabited and self-maintaining rather than dead static.
   - Before they can seal a pact, ***The Perfect Fifth*** ambushes the cavern rim, firing **466 Hz** harmonic lances to seize **Nine** and silence the "aberrant" enclave.
   - Sunny blasts *The Margin of Error* out through a narrow crystal canyon to cover Dex and Vicky's sled recovery; grazing crystal shards gouge the **twin deep-drift bow ice-plates** and a **466 Hz** lance blows **2 more vacuum tubes** (leaving **24 active tubes / 2 spares**).
 
@@ -91,39 +91,39 @@
 
 ---
 
-## Act III: The Four-Octave Chord
+## Act III: The Calibration Chamber
 
 ### Chapter 11 — *Noise Worth Keeping*
 - **Setting:** *The Margin of Error* galley (beside the conspiracy wall).
 - **Beats:**
-  - In the dim galley beside *SHAFT SIX / LOT 44*, the **Concordance Wayfarer Seal**, and the **Triad Harmonic Seal**, Dex cracks a cold **StarFizz Zero** and confesses his lingering Rock-4 impostor syndrome—maybe Zevra's right, and a patch-taped freighter doesn't belong in an ancient, clean galaxy.
-  - Vicky, Bram, Sunny, and even **Dr. Linnea Sato** push back: their messy analog vacuum tubes survived the **466 Hz** shockwave that would have fried a sleek Accord or Choir ship, and imperfect noise is the whole point of being alive.
-  - Studying the Forge schematic, **Dr. Sato** spots the solution: if they can rally the **Chorale enclave** to act as a living **466 Hz** resonator alongside *The Margin of Error*'s analog bus, they can feed **The Cantor** the **Four-Octave Concordance Chord** directly through the Forge's open intake plinth.
+  - In the dim galley beside *SHAFT SIX / LOT 44*, the **Concordance Wayfarer Seal**, and the **Triad Harmonic Seal**, Dex cracks a cold **StarFizz Zero** and gives voice to his lingering Rock-4 impostor syndrome—letting 2–3 earnest, unhurried emotional beats land between him and Vicky before Dex deflects with a wry joke.
+  - Vicky, Bram, Sunny, and **Dr. Linnea Sato** push back: their messy analog vacuum tubes survived the **466 Hz** shockwave that would have fried a sleek Accord or Choir ship, and imperfect living noise is the whole point of being out here.
+  - Studying the Forge schematic, **Dr. Sato** and **Vicky** spot the play: they don't need to out-gun Zevra—they can force a **Live Diagnostic Audit** inside **The Octave Forge**'s **Calibration Chamber**, using the **Chorale enclave** to screen their entry and *The Margin of Error*'s surviving analog telemetry as Exhibit A.
 
 ### Chapter 12 — *The Unlikely Chorus*
 - **Setting:** **The Crystal Refuge** & *The Margin of Error* engine room.
 - **Beats:**
   - Slipping back to **The Crystal Refuge**, Dex steps onto the open hull, strikes **Tesk's 233 Hz brass tuning fork**, and lets **Nine**'s final **0.01%** pulse carry a **116.5 Hz** trust-signal into the cavern.
-  - Answering the fork's warm analog ring, the **Chorale enclave** rises in a shimmering amber-gold cloud, forming up wing-to-wing around *The Margin of Error* as living harmonic amplifiers.
-  - In the engine room, Bram wires **Nine**, the **2 Vellani copper-coil capacitors**, and **Tesk's 233 Hz tuning fork** into the **24-tube** main bus—rigging the ship as a flying four-octave instrument with **2 spare tubes** left in the crate.
+  - Answering the fork's warm analog ring, the **Chorale enclave** rises in a shimmering amber-gold cloud, agreeing to escort *The Margin of Error* and lend their nursery-node memory to the audit.
+  - In the engine room, Bram rigs **Nine**, the **2 Vellani copper-coil capacitors**, and **Tesk's 233 Hz tuning fork** into the **24-tube** main bus as a hardened analog witness-relay to beam live ship and network telemetry straight into the Forge (**2 spare tubes** left in the crate).
 
-### Chapter 13 — *Shattering the Perfect Fifth*
-- **Setting:** Approach to **The Octave Forge**'s intake plinth.
+### Chapter 13 — *Through the Tuning Forks*
+- **Setting:** Approach to **The Octave Forge**'s outer baffles & **Calibration Chamber** airlock.
 - **Beats:**
   - *The Margin of Error* and its golden-amber **Chorale** escort charge **The Octave Forge**; **Zevra** spots them and opens fire with **466 Hz** lances from the **Calibration Spire** dish.
-  - Sunny weaves through the Forge's towering crystal forks while the **Chorale** drones screen the hull with counter-harmonics; two **466 Hz** hits blow **2 more vacuum tubes**, and Bram hot-swaps his final **2 spares** on the fly (**24 active tubes / 0 spares** left in Miri's crate).
-  - Enraged that a "tin-can freighter" refuses to die, Zevra cranks ***The Perfect Fifth***'s solid-state resonance array past redline to drown out Dex's analog carrier—causing **The Octave Forge**'s own **466 Hz** feedback loop to surge back down her emitter, frying her solid-state bridge and leaving ***The Perfect Fifth*** dead in the water.
+  - Sunny weaves through the Forge's towering crystal forks while the **Chorale** drones screen the hull; two **466 Hz** hits blow **2 more vacuum tubes**, and Bram hot-swaps his final **2 spares** on the fly (**24 active tubes / 0 spares** left in Miri's crate) to keep the analog witness-relay alive.
+  - Sunny skims **The Octave Forge**'s **Calibration Chamber** airlock, drops Dex, Vicky, **Dr. Sato**, and **Nine** inside under cover of the Chorale screen, and pulls back onto a hot extraction vector.
 
 ### Chapter 14 — *The High Octave*
-- **Setting:** **The Octave Forge** vibrating obsidian intake plinth (EVA) & *The Margin of Error* bridge / engine room.
+- **Setting:** **The Octave Forge**'s **Calibration Chamber** (cathedral-like white-glass acoustic amphitheater).
 - **Beats:**
-  - With under **8 minutes** left on the purge clock, Sunny holds *The Margin of Error* millimeters off **The Octave Forge**'s violently vibrating obsidian intake plinth while Dex and Vicky mag-boot onto the rim—guided by **Dr. Sato**'s phase-alignment calls over open comm—and wrestle the heavy physical induction clamp into place.
-  - Inside the engine room, Bram hits the bus: **Nine** provides the **116.5 Hz** foundation, **Tesk's 233 Hz brass tuning fork** anchors the fundamental, the **2 Vellani copper-coil capacitors** sing the **349.5 Hz** fifth, and the **Chorale enclave** outside projects the living **466 Hz** high octave.
-  - The **Four-Octave Concordance Chord** floods **The Octave Forge**; **The Cantor** halts the purge clock, registers the network as *inhabited*, and shifts the entire 90-kilometer megastructure from blinding white-gold to serene sapphire **Passive Archive Mode**.
+  - Face-to-face inside the **Calibration Chamber**, **Zevra** presents her pristine Choir logs to **The Cantor**'s towering interface, arguing that humanity and the Chorale are uncalibrated noise to be erased.
+  - Letting a serious beat land before flipping the room, Dex steps forward with **Vicky's cold-storage telemetry**, **Nine**'s 4,000-year archive, the **Chorale enclave**'s nursery memory, and *The Margin of Error*'s own battered analog witness-relay—proving the network is inhabited and exposing Zevra's forced purge as falsified diagnostic tampering.
+  - **The Cantor** halts the purge clock, shifts the 90-kilometer Forge to serene sapphire **Passive Archive Mode**, and revokes **The Choir of the First Note**'s purge authority. Shaken to her core, **Zevra** retreats to a limping ***The Perfect Fifth***, blows her docking clamps, and **escapes** through **Gate Sigma-Three** before they can intercept her.
 
-### Chapter 15 — *Harmony in Copper & Glass*
+### Chapter 15 — *Provisional Sky*
 - **Setting:** **The White Drift**, **The Concordance Ring** (Holding Bay Nine), & *The Margin of Error* outbound.
 - **Beats:**
-  - *The Margin of Error* tows Zevra's fried frigate back through **Gate Sigma-Three** (now humming safely alongside the **Chorale enclave**, free to roam **The White Drift**) and returns to Holding Bay Nine of **The Concordance Ring**, where Ring tenders restore **aft shields** and **deuterium** to **100%** and smooth the scoured **twin deep-drift bow ice-plates** (**port stabilizer four** remains dead silent).
-  - **Custodian-Archivist Seven** sentences **Cantor-Acolyte Zevra** to **Booth Six** right beside **Alistair Thorne** (**Booth Four**) and **Captain Renzo Vane** (**Booth Five**), awards Dex and Vicky a **20,000-credit Concordance Preservation Grant** (updating the ledger from **67,082** to **87,082 unencumbered credits**), and presents the **High-Octave Archive Seal**—which Bram bolts onto the galley conspiracy wall beside the **Triad Harmonic Seal**, **Concordance Wayfarer Seal**, and *SHAFT SIX / LOT 44*.
-  - **Seven** transfers **Archivist-Fragment Nine** into a repaired, full-power obsidian housing to work alongside **Dr. Linnea Sato** cataloging the unlocked **Cantor Archive**. Lifting off with **0 spare tubes** (needing a resupply run back to Gate Seventeen), cold **StarFizz Zero**, and Sunny's last wedge of **Kepler-9 cheddar**, Seven's first decrypted **Cantor Archive** star-map delivers the Book 8 hook: the Precursors didn't die out 4,112 cycles ago—the Archive holds one active, living **Zero-Drift** coordinate beyond the farthest rim broadcasting a slow, deliberate **233 Hz** distress call.
+  - *The Margin of Error* returns through **Gate Sigma-Three** (now humming safely alongside the free **Chorale enclave**) to Holding Bay Nine of **The Concordance Ring**, where Ring tenders restore **aft shields** and **deuterium** to **100%** and smooth the scoured **twin deep-drift bow ice-plates** (**port stabilizer four** remains dead silent; **0 spare tubes** remain).
+  - **Custodian-Archivist Seven** awards Dex and Vicky a **20,000-credit Concordance Preservation Grant** (updating the ledger from **67,082** to **87,082 unencumbered credits**), presents the **High-Octave Archive Seal** (bolted onto the conspiracy wall beside the **Triad Harmonic Seal**, **Concordance Wayfarer Seal**, and *SHAFT SIX / LOT 44*), and transfers **Nine** into a repaired full-power obsidian housing with **Dr. Linnea Sato** to catalog the unlocked **Cantor Archive**.
+  - **No neat reset:** because **Zevra escaped**, **The Choir of the First Note** files a formal **Charter Challenge** placing **Species 412**'s **Open-Transit Charter** and humanity's 17 gates under **Provisional Audit Review**. Lifting off needing a tube resupply at Gate Seventeen, cold **StarFizz Zero**, and Sunny's last wedge of **Kepler-9 cheddar**, Seven's first decrypted **Cantor Archive** star-map reveals the Book 8 hook: a living **Zero-Drift** coordinate beyond the farthest rim broadcasting a slow, deliberate **233 Hz** distress call—now a race against both the Choir's audit and a loose, rattled Zevra.
