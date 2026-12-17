@@ -15,7 +15,9 @@ param(
     [Parameter(Mandatory = $true)]
     [string]$BookDir,
 
-    [switch]$IncludeCanon
+    [switch]$IncludeCanon,
+
+    [int]$MinChapterWords = 0
 )
 
 $ErrorActionPreference = 'Stop'
@@ -57,6 +59,10 @@ if ($chapters.Count -eq 0) {
 
         $words = ([regex]::Matches($raw, '\b\S+\b')).Count
         $totalWords += $words
+
+        if ($MinChapterWords -gt 0 -and $words -lt $MinChapterWords) {
+            $hardErrors.Add("$($ch.Name): Below minimum word count ($words < $MinChapterWords).")
+        }
 
         $filterMatches = ([regex]::Matches($raw, '\bI\s+(saw|heard|felt|noticed|realized)\b', [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)).Count
         $craftRows += [PSCustomObject]@{
